@@ -17,11 +17,31 @@ It Works OS is an early-stage, free and open-source Linux-based desktop operatin
 
 The same operating system, different experiences. These are illustrative design proposals, not screenshots of a released OS.
 
+### Three different desktop experiences
+
 [![Dock layout](01-dock.png)](DESIGN.md#01--dock)
+
+**01. Dock layout.** A centered dock keeps frequently used applications close while leaving the workspace clear. The user can reposition or replace it as needed.
+
+[![Launcher layout](02-launcher.png)](DESIGN.md#02--launcher-and-taskbar)
+
+**02. Launcher and taskbar.** A familiar application menu and taskbar provide fast access to installed applications and open windows, using the same system foundation.
+
+[![Sidebar layout](03-sidebar.png)](DESIGN.md#03--sidebar)
+
+**03. Sidebar layout.** A persistent sidebar offers quick access to applications and workspaces. Users can choose the arrangement that suits their workflow.
+
+### Agent-driven change, with a protected foundation
 
 [![Agent-driven personalization](04-agent-personalization.png)](DESIGN.md#04--agent-driven-personalization)
 
-Explore the [complete set of five concept illustrations](DESIGN.md), including launcher, sidebar and protected architecture.
+**04. Agent-driven personalization.** An optional AI agent can write or rewrite desktop modules in an isolated workspace. Changes are built, tested and previewed before approval and activation; the known-good version is retained for recovery.
+
+[![Protected modular architecture](05-architecture-security.png)](DESIGN.md#05--trust-boundaries)
+
+**05. Protected modular architecture.** The flexible desktop is separated from application isolation, system services, kernel and boot integrity. Personalization does not implicitly grant administrative access; the proposed boundaries require verification.
+
+Explore the [complete set of five concept illustrations](DESIGN.md).
 
 ## Architecture direction
 
@@ -41,6 +61,7 @@ Explore the [complete set of five concept illustrations](DESIGN.md), including l
 - [Desktop concepts and experience](DESIGN.md)
 - [Verification strategy](TEST-STRATEGY.md)
 - [Contribution guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
 ## Roadmap
 

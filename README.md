@@ -8,9 +8,20 @@ It Works OS is an early-stage, free and open-source Linux-based desktop operatin
 
 - **Designed for people:** a responsive graphical environment, consistent interactions, thoughtful defaults and smooth animations.
 - **Personal by design:** modular components let users choose a dock, application launcher, sidebar, panel, workspaces, or a custom layout without rebuilding the system.
-- **Agent-ready:** documented configuration tools and APIs will enable an optional AI assistant of the user's choice to customize the desktop without modifying critical system files.
+- **Agent-ready:** optional AI coding agents can propose both configuration changes and new or rewritten desktop modules, through an isolated build, test, preview, approval, and rollback workflow rather than direct edits to the running system.
 - **Safe customization:** validated declarative configuration, previews, reversible changes, permission boundaries, and a reliable reset to defaults.
+- **Security by design:** a protected system foundation, application isolation, authenticated updates, explicit privilege boundaries, and recovery are core design goals. Security claims must be backed by testing.
 - **Linux freedom:** existing Linux applications and workflows remain available, and users control their own machines.
+
+## Desktop concepts
+
+The same operating system, different experiences. These are illustrative design proposals, not screenshots of a released OS.
+
+[![Dock layout](01-dock.png)](DESIGN.md#01--dock)
+
+[![Agent-driven personalization](04-agent-personalization.png)](DESIGN.md#04--agent-driven-personalization)
+
+Explore the [complete set of five concept illustrations](DESIGN.md), including launcher, sidebar and protected architecture.
 
 ## Architecture direction
 
@@ -18,6 +29,18 @@ It Works OS is an early-stage, free and open-source Linux-based desktop operatin
 - A Wayland-compatible graphical stack with a modular compositor, window management, and desktop shell.
 - A versioned desktop configuration model with a documented API, validation and rollback for both graphical tools and AI agents.
 - Reproducible builds, accessibility, and measurable performance and stability.
+
+## Design and development documents
+
+- [Development history and public phase](DEVELOPMENT-HISTORY.md)
+- [Product vision](PRODUCT-VISION.md)
+- [Architecture](ARCHITECTURE.md)
+- [Security by design](SECURITY-ARCHITECTURE.md)
+- [Agent-driven desktop engineering](AGENT-EXTENSIBILITY.md)
+- [Roadmap and acceptance gates](ROADMAP.md)
+- [Desktop concepts and experience](DESIGN.md)
+- [Verification strategy](TEST-STRATEGY.md)
+- [Contribution guide](CONTRIBUTING.md)
 
 ## Roadmap
 
@@ -30,7 +53,7 @@ It Works OS is an early-stage, free and open-source Linux-based desktop operatin
 
 ## Project status
 
-This is the initial design and planning stage. The custom desktop environment and bootable distribution are not implemented yet. The roadmap describes intended work, not released features.
+The project grew out of earlier private exploration and experimentation with Linux desktop customization over the preceding months. Earlier private work included exploration of the Linux kernel and application adaptation across Debian, Ubuntu, Linux Mint and other Linux environments. This repository marks the start of public development and records the design direction, open engineering questions and planned milestones. The custom desktop environment and bootable distribution are not implemented yet; the roadmap describes intended work, not released features.
 
 ## Contributing
 
